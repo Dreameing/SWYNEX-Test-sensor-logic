@@ -1,0 +1,8 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-0001,2026-01-03T08:00:00Z,voltage,,60,open
+SYN-0002,2026-01-03T09:00:00Z,current,15,,pending
+SYN-0003,,temperature,40,55,open
+SYN-0004,2026-01-03T10:00:00Z,voltage,-12,60,open
+SYN-0005,2026-01-03T11:00:00Z,current,150,50,pending
+SYN-0006,2026-01-03T12:00:00Z,temperature,250,55,open
+SYN-0007,2026-01-03T13:00:00Z,voltage,60,60,open

@@ -1,0 +1,5 @@
+=== Sensor Logic Test Run (2026-12-25T03:23:42.872371Z) ===
+[practice-data.csv] Total: 24, Valid: 24, Normal: 11, Alert: 13
+[synthetic-edge-cases.csv] Total: 7, Missing: 3, Out-of-Range: 3
+[Boundary Check SYN-0007] value=60, threshold=60 -> NORMAL
+[Empty input test] Input rows: 0, Output rows: 0
